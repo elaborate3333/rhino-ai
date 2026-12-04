@@ -1,0 +1,30 @@
+newmtl DarkGlass
+Kd 0.08 0.15 0.22
+Ka 0.02 0.04 0.06
+newmtl BaseGlass
+Kd 0.06 0.27 0.24
+Ka 0.02 0.07 0.06
+newmtl WhiteCladding
+Kd 0.84 0.86 0.83
+Ka 0.22 0.22 0.2
+newmtl Silver
+Kd 0.58 0.63 0.64
+Ka 0.15 0.16 0.16
+newmtl LogoGreen
+Kd 0.02 0.43 0.2
+Ka 0.01 0.1 0.04
+newmtl RoofFrame
+Kd 0.82 0.84 0.82
+Ka 0.2 0.2 0.18
+newmtl RoofSurface
+Kd 0.48 0.52 0.51
+Ka 0.12 0.13 0.13
+newmtl RoofEquipment
+Kd 0.54 0.56 0.54
+Ka 0.12 0.13 0.12
+newmtl Entrance
+Kd 0.16 0.18 0.19
+Ka 0.04 0.05 0.05
+newmtl Site
+Kd 0.42 0.43 0.42
+Ka 0.1 0.1 0.1
